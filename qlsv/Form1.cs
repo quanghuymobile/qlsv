@@ -259,6 +259,17 @@ namespace qlsv
             // no-op (DB write-through)
         }
 
+        private void btnQuanLyLop_Click(object sender, EventArgs e)
+        {
+            using (var f = new ClassForm())
+            {
+                f.ShowDialog(this);
+            }
+
+            // Refresh combobox lớp sau khi đóng form quản lý lớp
+            try { LoadClasses(); } catch { /* ignore */ }
+        }
+
         private void ClearInputs()
         {
             txtMaSV.Text = "";

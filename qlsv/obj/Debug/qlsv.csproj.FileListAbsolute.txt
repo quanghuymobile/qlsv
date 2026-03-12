@@ -7,3 +7,13 @@ D:\workspace\c#\qlsv\qlsv\obj\Debug\qlsv.csproj.GenerateResource.cache
 D:\workspace\c#\qlsv\qlsv\obj\Debug\qlsv.csproj.CoreCompileInputs.cache
 D:\workspace\c#\qlsv\qlsv\obj\Debug\qlsv.exe
 D:\workspace\c#\qlsv\qlsv\obj\Debug\qlsv.pdb
+D:\workspace\c#\qlsv2\qlsv\bin\Debug\qlsv.exe.config
+D:\workspace\c#\qlsv2\qlsv\bin\Debug\qlsv.exe
+D:\workspace\c#\qlsv2\qlsv\bin\Debug\qlsv.pdb
+D:\workspace\c#\qlsv2\qlsv\obj\Debug\qlsv.csproj.AssemblyReference.cache
+D:\workspace\c#\qlsv2\qlsv\obj\Debug\qlsv.Properties.Resources.resources
+D:\workspace\c#\qlsv2\qlsv\obj\Debug\qlsv.csproj.GenerateResource.cache
+D:\workspace\c#\qlsv2\qlsv\obj\Debug\qlsv.csproj.CoreCompileInputs.cache
+D:\workspace\c#\qlsv2\qlsv\obj\Debug\qlsv.exe
+D:\workspace\c#\qlsv2\qlsv\obj\Debug\qlsv.pdb
+D:\workspace\c#\qlsv2\qlsv\obj\Debug\qlsv.ClassForm.resources

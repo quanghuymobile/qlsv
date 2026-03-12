@@ -47,6 +47,7 @@ namespace qlsv
             this.txtMaSV = new System.Windows.Forms.TextBox();
             this.lblMaSV = new System.Windows.Forms.Label();
             this.grpChucNang = new System.Windows.Forms.GroupBox();
+            this.btnQuanLyLop = new System.Windows.Forms.Button();
             this.btnLuu = new System.Windows.Forms.Button();
             this.btnXoa = new System.Windows.Forms.Button();
             this.btnSua = new System.Windows.Forms.Button();
@@ -236,6 +237,7 @@ namespace qlsv
             // 
             this.grpChucNang.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.grpChucNang.Controls.Add(this.btnQuanLyLop);
             this.grpChucNang.Controls.Add(this.btnLuu);
             this.grpChucNang.Controls.Add(this.btnXoa);
             this.grpChucNang.Controls.Add(this.btnSua);
@@ -247,6 +249,16 @@ namespace qlsv
             this.grpChucNang.TabIndex = 1;
             this.grpChucNang.TabStop = false;
             this.grpChucNang.Text = "Chức năng";
+            // 
+            // btnQuanLyLop
+            // 
+            this.btnQuanLyLop.Location = new System.Drawing.Point(550, 28);
+            this.btnQuanLyLop.Name = "btnQuanLyLop";
+            this.btnQuanLyLop.Size = new System.Drawing.Size(130, 30);
+            this.btnQuanLyLop.TabIndex = 5;
+            this.btnQuanLyLop.Text = "Quản lý lớp";
+            this.btnQuanLyLop.UseVisualStyleBackColor = true;
+            this.btnQuanLyLop.Click += new System.EventHandler(this.btnQuanLyLop_Click);
             // 
             // btnLuu
             // 
@@ -428,6 +440,7 @@ namespace qlsv
         private System.Windows.Forms.TextBox txtTim;
         private System.Windows.Forms.Label lblTim;
         private System.Windows.Forms.Button btnLuu;
+        private System.Windows.Forms.Button btnQuanLyLop;
     }
 }
 
