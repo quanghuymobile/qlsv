@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Sinh Viên</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Quản Lý Sinh Viên</h1>
+        
+        <div class="form-container">
+            <h2>Thêm Sinh Viên</h2>
+            <form id="studentForm">
+                <input type="text" id="maSV" placeholder="Mã sinh viên" required>
+                <input type="text" id="hoTen" placeholder="Họ và tên" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="text" id="lop" placeholder="Lớp" required>
+                <button type="submit">Thêm</button>
+            </form>
+        </div>
+
+        <div class="table-container">
+            <h2>Danh Sách Sinh Viên</h2>
+            <table id="studentTable">
+                <thead>
+                    <tr>
+                        <th>Mã SV</th>
+                        <th>Họ và Tên</th>
+                        <th>Email</th>
+                        <th>Lớp</th>
+                        <th>Thao Tác</th>
+                    </tr>
+                </thead>
+                <tbody id="studentList">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
